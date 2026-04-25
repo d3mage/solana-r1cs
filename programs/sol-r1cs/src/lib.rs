@@ -19,7 +19,12 @@ declare_id!("G6jvBa6f98AESVyMdpgwLm8cZQSYismh4NVf7AfjidFe");
 pub mod sol_r1cs {
     use super::*;
 
-    pub fn initialize(ctx: Context<Initialize>, rows: u16, r: Vec<u16>, o: Vec<u16>) -> Result<()> {
-        initialize::handler(ctx, rows, cols, l, r, o)
+    pub fn initialize(
+        ctx: Context<Initialize>,
+        l: Vec<Vec<u16>>,
+        r: Vec<Vec<u16>>,
+        o: Vec<Vec<u16>>,
+    ) -> Result<()> {
+        initialize::handler(ctx, l, r, o)
     }
 }

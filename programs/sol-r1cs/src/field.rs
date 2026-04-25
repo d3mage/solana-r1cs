@@ -124,7 +124,7 @@ impl<const P: u16> Div for PrimeField<P> {
 mod tests {
     use crate::field::is_prime;
 
-    use super::{PrimeField, F19};
+    use super::PrimeField;
 
     #[test]
     fn is_prime_tests() {
